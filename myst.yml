@@ -1,0 +1,11 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  id: 5394c41b-caae-4717-af8d-304ce0b89453
+  title: FLUX.1 und FLUX.1 Kontext
+  description: FLUX.1 und FLUX.1 Kontext
+  authors: ['Benjamin Mehl', 'Serhat Alpay', 'Paul Michels']
+  date: '2026-07-01'                  
+
+site:
+  template: book-theme
