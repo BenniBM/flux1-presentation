@@ -7,6 +7,8 @@ Dieses Projekt ist eine Praesentation zu FLUX.1; der Hauptinhalt liegt in `noteb
 - `python3`
 - `jupyter-book`
 
+- Requirements installieren: `pip install -r requirements.txt`
+
 ## Starten des Projektes
 
 ```bash
